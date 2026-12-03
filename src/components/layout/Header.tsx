@@ -29,7 +29,7 @@ export const Header = () => {
           <Link to="/" className="flex items-center">
             <img 
               src={logoLandscape} 
-              alt="JSG Liquidators logo" 
+              alt="JSG ESTATE LIQUIDATORS logo" 
               className="h-16 w-auto" width={87} height={64} fetchPriority="high"
             />
           </Link>

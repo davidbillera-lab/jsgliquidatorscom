@@ -11,7 +11,7 @@ const serviceCatalog = {
   areaServed: { "@type": "State", name: "Colorado" },
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "JSG Liquidators Services",
+    name: "JSG ESTATE LIQUIDATORS Services",
     itemListElement: [
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Estate Sales & Online Auctions", description: "Online estate sale planning, item research, photography, listings and buyer coordination." } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Business Liquidation", description: "Custom asset liquidation planning and online sales options for business transitions." } },
@@ -27,7 +27,7 @@ const speakablePage = {
   "@type": "WebPage",
   "@id": "https://jsgliquidators.com/#webpage",
   url: "https://jsgliquidators.com/",
-  name: "Denver Estate Sales & Liquidation | JSG Liquidators",
+  name: "Denver Estate Sales & Liquidation | JSG ESTATE LIQUIDATORS",
   isPartOf: { "@id": "https://jsgliquidators.com/#website" },
   about: { "@id": "https://jsgliquidators.com/#business" },
   primaryImageOfPage: { "@type": "ImageObject", url: "https://jsgliquidators.com/hero-estate-sale.webp" },

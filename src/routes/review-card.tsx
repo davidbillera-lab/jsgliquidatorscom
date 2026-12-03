@@ -4,10 +4,10 @@ import ReviewCard from "@/pages/ReviewCard";
 
 export const Route = createFileRoute("/review-card")({
   head: () => ({ meta: [
-    { title: "Review QR Card | JSG Liquidators" },
-    { name: "description", content: "Review QR Card for JSG Liquidators customers." },
-    { property: "og:title", content: "Review QR Card | JSG Liquidators" },
-    { property: "og:description", content: "Review QR Card for JSG Liquidators customers." },
+    { title: "Review QR Card | JSG ESTATE LIQUIDATORS" },
+    { name: "description", content: "Review QR Card for JSG ESTATE LIQUIDATORS customers." },
+    { property: "og:title", content: "Review QR Card | JSG ESTATE LIQUIDATORS" },
+    { property: "og:description", content: "Review QR Card for JSG ESTATE LIQUIDATORS customers." },
     { property: "og:type", content: "website" },
     { name: "twitter:card", content: "summary" },
     { name: "robots", content: "noindex, nofollow" },

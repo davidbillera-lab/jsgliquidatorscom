@@ -239,7 +239,7 @@ const WhyWorkWithUs = () => {
                 Expert Junk Removal with Revenue Recovery
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                JSG Liquidators starts with the property and your goals. We quote removal work upfront and, with your approval, evaluate suitable items for separate auction or e-commerce sale before removal.
+                JSG ESTATE LIQUIDATORS starts with the property and your goals. We quote removal work upfront and, with your approval, evaluate suitable items for separate auction or e-commerce sale before removal.
               </p>
               
               <h3 className="text-xl font-semibold text-foreground mb-4">What sets our junk removal service apart:</h3>
@@ -358,7 +358,7 @@ const WhyWorkWithUs = () => {
             className="text-center mb-12"
           >
             <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-4">
-              Why Denver Families Choose JSG Estate Liquidators
+              Why Denver Families Choose JSG ESTATE LIQUIDATORS
             </h2>
           </motion.div>
 
@@ -482,7 +482,7 @@ const WhyWorkWithUs = () => {
           >
             <Users className="w-12 h-12 text-primary mx-auto mb-4" />
             <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mb-6">
-              Meet the JSG Estate Liquidators Team
+              Meet the JSG ESTATE LIQUIDATORS Team
             </h2>
             <p className="text-lg text-muted-foreground mb-6">
               We're a Denver-based family business with deep roots in Colorado's estate sale and auction community. Our team combines decades of experience in antique appraisal, auction management, and compassionate customer service.

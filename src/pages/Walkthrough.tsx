@@ -129,7 +129,7 @@ const Walkthrough = () => {
     <Layout>
       <SEOHead
         title="Free Walk-Through Estimate | Denver Estate Liquidation"
-        description="Request a free 1-hour on-site walk-through with JSG Liquidators. Weekday appointments across the Denver metro. Call (805) 444-4069."
+        description="Request a free 1-hour on-site walk-through with JSG ESTATE LIQUIDATORS. Weekday appointments across the Denver metro. Call (805) 444-4069."
         canonical="/walkthrough"
         keywords="free estate walkthrough Denver, estate liquidation estimate, on-site estate consultation Colorado, cleanout quote walkthrough"
         breadcrumbs={[

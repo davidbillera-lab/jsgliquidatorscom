@@ -67,7 +67,7 @@ const ServiceAreaPage = () => {
   const faqSchema = [
     {
       question: `What estate liquidation services do you offer in ${area.city}?`,
-      answer: `JSG Liquidators provides estate sales and online auctions, e-commerce consignment, business liquidation, estate cleanouts, and junk removal throughout ${area.city} and ${area.county}. Cleanout work is quoted and paid upfront; optional sale proceeds may help you recoup that expense.`,
+      answer: `JSG ESTATE LIQUIDATORS provides estate sales and online auctions, e-commerce consignment, business liquidation, estate cleanouts, and junk removal throughout ${area.city} and ${area.county}. Cleanout work is quoted and paid upfront; optional sale proceeds may help you recoup that expense.`,
     },
     {
       question: `How much does estate cleanout cost in ${area.city}?`,
@@ -268,7 +268,7 @@ const ServiceAreaPage = () => {
             >
               <span className="text-accent font-medium text-sm uppercase tracking-wider">Local Expertise</span>
               <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mt-2 mb-6">
-                Why {area.city} Families Choose JSG Liquidators
+                Why {area.city} Families Choose JSG ESTATE LIQUIDATORS
               </h2>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
                 {area.whyLocal}
@@ -449,7 +449,7 @@ const ServiceAreaPage = () => {
               Ready for Your Free {area.city} Estate Consultation?
             </h2>
             <p className="text-xl text-primary-foreground/80 mb-8">
-              Contact JSG Liquidators today for a free, no-obligation estate evaluation in {area.city}. Cleanout work is quoted and paid upfront; optional auction and e-commerce proceeds may help you recoup that expense.
+              Contact JSG ESTATE LIQUIDATORS today for a free, no-obligation estate evaluation in {area.city}. Cleanout work is quoted and paid upfront; optional auction and e-commerce proceeds may help you recoup that expense.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button asChild variant="hero" size="xl">

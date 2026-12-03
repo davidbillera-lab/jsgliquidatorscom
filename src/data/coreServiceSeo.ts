@@ -1,7 +1,7 @@
 export interface CoreServiceSeo {
   slug: string;
   name: string;
-  /** Page title before the " | JSG Liquidators" suffix. Keep full title under 60 chars. */
+  /** Page title before the " | JSG ESTATE LIQUIDATORS" suffix. Keep full title under 60 chars. */
   title: string;
   h1: string;
   /** 150-160 characters, includes the phone number and a call to action. */
@@ -27,7 +27,7 @@ export const coreServiceSeo: CoreServiceSeo[] = [
       {
         heading: "What a JSG estate sale includes",
         paragraphs: [
-          "An estate sale with JSG Liquidators is run online rather than as a weekend crowd in the house. That keeps strangers out of the home, gives each listing time to be seen, and lets buyers outside the Denver metro bid on items that suit them.",
+          "An estate sale with JSG ESTATE LIQUIDATORS is run online rather than as a weekend crowd in the house. That keeps strangers out of the home, gives each listing time to be seen, and lets buyers outside the Denver metro bid on items that suit them.",
           "We start with a walkthrough. Family members tell us what stays, what goes and what needs a closer look. Approved items are researched, photographed and written up with honest condition notes, then grouped into lots and listed through Denver Online Auctions, our eBay store or another suitable channel.",
           "When the auction closes, we coordinate buyer payment and scheduled pickup windows, so you are not fielding calls or meeting buyers at the door. Afterward you receive a settlement report under the terms we agreed in writing.",
         ],
@@ -180,7 +180,7 @@ export const coreServiceSeo: CoreServiceSeo[] = [
       {
         heading: "When businesses call us",
         paragraphs: [
-          "Owners call JSG Liquidators when closing a business, relocating, downsizing an office, retiring, or clearing surplus equipment and inventory. We work with restaurants, retail shops, offices, workshops and warehouses across the Denver metro and Front Range.",
+          "Owners call JSG ESTATE LIQUIDATORS when closing a business, relocating, downsizing an office, retiring, or clearing surplus equipment and inventory. We work with restaurants, retail shops, offices, workshops and warehouses across the Denver metro and Front Range.",
           "The goal is to turn approved assets into sales where possible and leave the space ready for handover, while working around your lease or closing date.",
         ],
       },

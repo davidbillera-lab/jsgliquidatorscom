@@ -12,7 +12,7 @@ export const cityLandingContent: Record<string, CityLandingContent> = {
   "highlands-ranch": {
     title: "Estate Sales & Cleanouts in Highlands Ranch",
     description: "Highlands Ranch estate sales, cleanouts and consignment. 35% sale commission; cleanouts quoted separately. Arrange a free walk-through with JSG.",
-    introduction: "Estate sales and estate cleanouts in Highlands Ranch start with a plan for your home, your belongings and your deadline. JSG Liquidators helps families choose online auctions, e-commerce consignment, removal services or a combination, with separate written terms for sales and cleanout work.",
+    introduction: "Estate sales and estate cleanouts in Highlands Ranch start with a plan for your home, your belongings and your deadline. JSG ESTATE LIQUIDATORS helps families choose online auctions, e-commerce consignment, removal services or a combination, with separate written terms for sales and cleanout work.",
     sections: [
       { heading: "Downsizing a Highlands Ranch family home", paragraphs: [
         "Moving from a multi-room home can mean deciding what to do with furniture, basement storage, garage contents and recreational equipment at the same time. Start with the belongings you want to take with you. Set aside family documents and keepsakes before deciding what should be evaluated for sale or included in a cleanout.",
@@ -32,7 +32,7 @@ export const cityLandingContent: Record<string, CityLandingContent> = {
   denver: {
     title: "Estate Sales & Cleanouts in Denver",
     description: "Denver estate sales, online auctions and estate cleanouts. Compare 35% consignment commission with separate upfront cleanout quotes. Free consultation.",
-    introduction: "Estate sales Denver families need often begin with a bigger question: what should be kept, sold or removed? JSG Liquidators provides estate liquidation, online auctions, e-commerce consignment and estate cleanouts in Denver with a property-specific plan and clear, separate charges.",
+    introduction: "Estate sales Denver families need often begin with a bigger question: what should be kept, sold or removed? JSG ESTATE LIQUIDATORS provides estate liquidation, online auctions, e-commerce consignment and estate cleanouts in Denver with a property-specific plan and clear, separate charges.",
     sections: [
       { heading: "Estate liquidation for Denver homes and condos", paragraphs: [
         "A Capitol Hill home with several floors presents a different project from a Central Park house or a condo near Cherry Creek. The first walk-through identifies the rooms involved, items to preserve and practical access issues. Let us know about basements, detached garages and storage areas so the written scope reflects the actual work.",
@@ -52,7 +52,7 @@ export const cityLandingContent: Record<string, CityLandingContent> = {
   "castle-rock": {
     title: "Estate Sales & Cleanouts in Castle Rock",
     description: "Castle Rock estate sales, property cleanouts and business liquidation. 35% auction or consignment commission; separate cleanout quotes after a walk-through.",
-    introduction: "Estate sales and property cleanouts in Castle Rock need to account for both the contents and the property layout. JSG Liquidators offers online auctions, e-commerce consignment, estate cleanouts and business liquidation with free consultations and separate written pricing for each service.",
+    introduction: "Estate sales and property cleanouts in Castle Rock need to account for both the contents and the property layout. JSG ESTATE LIQUIDATORS offers online auctions, e-commerce consignment, estate cleanouts and business liquidation with free consultations and separate written pricing for each service.",
     sections: [
       { heading: "From Castle Rock neighborhoods to acreage properties", paragraphs: [
         "A home in The Meadows or Crystal Valley can involve several rooms, a garage and basement storage. A property outside town may also have a workshop, shed or outbuilding. Include every area you want reviewed in the initial conversation so the scope is not based only on the main house.",
@@ -72,7 +72,7 @@ export const cityLandingContent: Record<string, CityLandingContent> = {
   englewood: {
     title: "Estate Sales & Cleanouts in Englewood",
     description: "Englewood estate sales, cleanouts and e-commerce consignment. Review your options, the 35% sale commission and separate upfront quotes. Free walk-through.",
-    introduction: "Estate sales and estate cleanouts in Englewood can be arranged together or separately. JSG Liquidators helps households and businesses review approved belongings, choose suitable online selling options and define any removal work before agreeing to a written plan.",
+    introduction: "Estate sales and estate cleanouts in Englewood can be arranged together or separately. JSG ESTATE LIQUIDATORS helps households and businesses review approved belongings, choose suitable online selling options and define any removal work before agreeing to a written plan.",
     sections: [
       { heading: "Sorting Englewood basements, garages and homes", paragraphs: [
         "Established bungalows and ranch homes can hold a substantial amount of contents in relatively compact spaces. A walk-through looks beyond the main rooms to basement storage, garages and any furniture that will require careful access planning. Start by identifying family papers and belongings you want to keep.",
@@ -92,7 +92,7 @@ export const cityLandingContent: Record<string, CityLandingContent> = {
   littleton: {
     title: "Estate Sales & Cleanouts in Littleton",
     description: "Littleton estate sales, downsizing and cleanouts. 35% auction and e-commerce commission; cleanouts paid upfront under a separate quote. Free consultation.",
-    introduction: "Estate sales and estate cleanouts in Littleton start with your priorities: preserving family belongings, selling approved items and deciding what needs to leave the property. JSG Liquidators offers online auctions, e-commerce consignment and separately quoted cleanout work for local households and businesses.",
+    introduction: "Estate sales and estate cleanouts in Littleton start with your priorities: preserving family belongings, selling approved items and deciding what needs to leave the property. JSG ESTATE LIQUIDATORS offers online auctions, e-commerce consignment and separately quoted cleanout work for local households and businesses.",
     sections: [
       { heading: "Littleton downsizing and family estate transitions", paragraphs: [
         "A historic home near downtown Littleton can have different storage and access needs from a larger suburban property in the surrounding service area. During a walk-through, identify the rooms included, belongings reserved for family and any basement or garage contents that need attention.",

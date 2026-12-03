@@ -108,7 +108,7 @@ const Contact = () => {
         title="Contact Us | Denver Estate Sale Company"
         description="Free estate liquidation consultation in Denver. Call David (805) 444-4069 or Vincent (805) 340-4817. Serving the entire Denver metro & Front Range."
         canonical="/contact"
-        keywords="contact JSG Liquidators, free estate sale consultation Denver, estate liquidation quote Colorado, junk removal quote Denver, estate cleanout contact"
+        keywords="contact JSG ESTATE LIQUIDATORS, free estate sale consultation Denver, estate liquidation quote Colorado, junk removal quote Denver, estate cleanout contact"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "Contact", url: "/contact" },
@@ -323,7 +323,7 @@ const Contact = () => {
                     <h3 className="font-semibold text-foreground">Business Hours</h3>
                     <p className="text-muted-foreground">Monday - Friday: 8am - 6pm Mountain Time</p>
                     <p className="text-muted-foreground">Saturday - Sunday: Phone calls taken</p>
-                    <p className="text-sm text-muted-foreground mt-2">JSG Liquidators is operated by JSG Liquidators LLC.</p>
+                    <p className="text-sm text-muted-foreground mt-2">JSG ESTATE LIQUIDATORS is operated by JSG Liquidators LLC.</p>
                   </div>
                 </div>
               </div>

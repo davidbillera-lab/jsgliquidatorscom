@@ -28,7 +28,7 @@ export const serviceLocationData: ServiceLocationContent[] = [
     getMetaKeywords: (city) => `estate sales ${city}, estate sale company ${city} CO, online estate auctions ${city}, estate liquidation ${city} Colorado`,
     getHeroHeadline: (city) => `Estate Sales & Online Auctions in ${city}`,
     getHeroSubheadline: (city) => `Custom online estate sale plans for ${city} families, estates and property transitions.`,
-    getIntro: (city, county) => `JSG Liquidators provides online estate sale services in ${city} and throughout ${county}. We research, photograph and list approved items through suitable auction channels, then coordinate buyer communication, payment and pickup. Each project begins with a free consultation and a plan based on the property, the items and the client's goals.`,
+    getIntro: (city, county) => `JSG ESTATE LIQUIDATORS provides online estate sale services in ${city} and throughout ${county}. We research, photograph and list approved items through suitable auction channels, then coordinate buyer communication, payment and pickup. Each project begins with a free consultation and a plan based on the property, the items and the client's goals.`,
     benefits: [
       "Online auction access beyond local in-person shoppers",
       "Item research, photography and detailed catalog descriptions",
@@ -59,7 +59,7 @@ export const serviceLocationData: ServiceLocationContent[] = [
     getMetaKeywords: (city) => `consignment ${city}, e-commerce consignment ${city} CO, sell items online ${city}, eBay consignment ${city}`,
     getHeroHeadline: (city) => `E-Commerce Consignment in ${city}`,
     getHeroSubheadline: (city) => `Item evaluation, online listings and order handling for approved ${city} consignments.`,
-    getIntro: (city, county) => `JSG Liquidators provides e-commerce consignment for approved items in ${city} and throughout ${county}. We evaluate each item, select a suitable marketplace, create the listing and manage buyer communication, packing and shipping. Selling time depends on the item, price, platform and buyer demand.`,
+    getIntro: (city, county) => `JSG ESTATE LIQUIDATORS provides e-commerce consignment for approved items in ${city} and throughout ${county}. We evaluate each item, select a suitable marketplace, create the listing and manage buyer communication, packing and shipping. Selling time depends on the item, price, platform and buyer demand.`,
     benefits: [
       "Item-by-item evaluation and marketplace selection",
       "Product photography and detailed listings",
@@ -90,7 +90,7 @@ export const serviceLocationData: ServiceLocationContent[] = [
     getMetaKeywords: (city) => `business liquidation ${city}, commercial liquidation ${city} CO, office liquidation ${city}, asset liquidation ${city} Colorado`,
     getHeroHeadline: (city) => `Business Liquidation in ${city}`,
     getHeroSubheadline: (city) => `A custom sales and property plan for approved assets from a closure, relocation or downsizing.`,
-    getIntro: (city, county) => `JSG Liquidators creates custom business liquidation plans in ${city} and throughout ${county}. We review the approved assets, recommend suitable auction or e-commerce channels, prepare listings and coordinate buyers. Removal or property clearing, when requested, is scoped and quoted separately.`,
+    getIntro: (city, county) => `JSG ESTATE LIQUIDATORS creates custom business liquidation plans in ${city} and throughout ${county}. We review the approved assets, recommend suitable auction or e-commerce channels, prepare listings and coordinate buyers. Removal or property clearing, when requested, is scoped and quoted separately.`,
     benefits: [
       "Custom inventory and sales-channel planning",
       "Online listings for approved furniture, equipment, inventory and fixtures",
@@ -121,7 +121,7 @@ export const serviceLocationData: ServiceLocationContent[] = [
     getMetaKeywords: (city) => `estate cleanout ${city}, estate cleanout services ${city} CO, property cleanout ${city}, house cleanout ${city} Colorado`,
     getHeroHeadline: (city) => `Estate Cleanouts in ${city}`,
     getHeroSubheadline: (city) => `A clearly scoped ${city} cleanout plan with upfront pricing and optional resale services.`,
-    getIntro: (city, county) => `JSG Liquidators provides estate cleanouts in ${city} and throughout ${county}. We walk the property, discuss what must remain, identify approved items for possible sale and provide a clear cleanout quote. The cleanout cost is paid upfront. Optional sale proceeds may help recoup some or all of that expense, but results are not guaranteed.`,
+    getIntro: (city, county) => `JSG ESTATE LIQUIDATORS provides estate cleanouts in ${city} and throughout ${county}. We walk the property, discuss what must remain, identify approved items for possible sale and provide a clear cleanout quote. The cleanout cost is paid upfront. Optional sale proceeds may help recoup some or all of that expense, but results are not guaranteed.`,
     benefits: [
       "Property walkthrough and written scope before work begins",
       "Cleanout cost quoted and paid upfront",
@@ -152,7 +152,7 @@ export const serviceLocationData: ServiceLocationContent[] = [
     getMetaKeywords: (city) => `junk removal ${city}, junk removal services ${city} CO, junk hauling ${city}, property clearing ${city} Colorado`,
     getHeroHeadline: (city) => `Junk Removal in ${city}`,
     getHeroSubheadline: (city) => `Removal work quoted upfront, with optional evaluation of approved items for resale.`,
-    getIntro: (city, county) => `JSG Liquidators provides quoted junk removal in ${city} and throughout ${county}. We assess the scope, access, labor and disposal needs before work begins. With the client's approval, items with resale potential can be evaluated for auction or e-commerce sale. Those sales are separate and are never guaranteed to cover removal costs.`,
+    getIntro: (city, county) => `JSG ESTATE LIQUIDATORS provides quoted junk removal in ${city} and throughout ${county}. We assess the scope, access, labor and disposal needs before work begins. With the client's approval, items with resale potential can be evaluated for auction or e-commerce sale. Those sales are separate and are never guaranteed to cover removal costs.`,
     benefits: [
       "Upfront removal quote based on the approved scope",
       "Furniture, household contents and general property clearing",
@@ -183,7 +183,7 @@ export const serviceLocationData: ServiceLocationContent[] = [
     getMetaKeywords: (city) => `hoarder cleanout ${city}, hoarding cleanup ${city} CO, heavy content cleanout ${city}, clutter removal ${city}`,
     getHeroHeadline: (city) => `Hoarder Cleanout Planning in ${city}`,
     getHeroSubheadline: (city) => `A discreet property assessment, clear scope and upfront cleanout quote.`,
-    getIntro: (city, county) => `JSG Liquidators evaluates heavy-content and hoarder cleanouts in ${city} and throughout ${county} with discretion. We review the property, access, client priorities and any specialist conditions before proposing a scope. Cleanout work is quoted and paid upfront. Approved items may be considered for separate resale, but no sale result is guaranteed.`,
+    getIntro: (city, county) => `JSG ESTATE LIQUIDATORS evaluates heavy-content and hoarder cleanouts in ${city} and throughout ${county} with discretion. We review the property, access, client priorities and any specialist conditions before proposing a scope. Cleanout work is quoted and paid upfront. Approved items may be considered for separate resale, but no sale result is guaranteed.`,
     benefits: [
       "Private consultation and property-specific planning",
       "Room-by-room handling based on client instructions",

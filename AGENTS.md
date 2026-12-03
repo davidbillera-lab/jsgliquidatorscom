@@ -10,6 +10,7 @@
 - The Google reviews feed reads the verified "JSG Liquidators LLC" listing through the google_business_profile connector gateway with pinned account/location IDs in `getGoogleReviews.functions.ts` (env-overridable); never route it through Places searchText, which finds no match for the business.
 - The Ask JSG chat streams from `src/routes/api/chat.ts`; its knowledge is built from the site's data files in `src/server/ai/askJsgContext.ts` — answers stay in sync with page content.
 - Search-only blog copy lives in `src/data/pageSearchMetadata.ts`; page metadata uses this shared map without changing visible article titles or body content, so summaries stay concise and factual.
+- Keep keyword-first titles within 65 characters; omit the appended brand suffix when it would exceed that limit rather than truncating the service or location.
 - Blog detail loaders throw `notFound()` for absent published articles instead of returning empty data, preventing blank successful responses for missing posts.
 - Public business profile links are shared by the footer and sitewide schema through `src/data/businessProfiles.ts` — keeps both lists and exact URLs in sync.
 - The private SEO report joins shared business profiles with admin-only `seo_profile_checks` records; dates and evidence are saved manually, never inferred from page opens or presented as automated checks.

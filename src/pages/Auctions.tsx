@@ -26,7 +26,7 @@ const Auctions = () => {
     <Layout>
       <SEOHead
         title="Denver Estate Sale Auctions & eBay Store"
-        description="Bid on JSG Liquidators estate auctions and shop our eBay store for antiques, collectibles and furniture from Denver-area estates. Updated with new listings."
+        description="Bid on JSG ESTATE LIQUIDATORS estate auctions and shop our eBay store for antiques, collectibles and furniture from Denver-area estates. Updated with new listings."
         canonical="/auctions"
         keywords="online auctions Denver, estate sale auctions Colorado, antique auctions, eBay estate sales Denver, Denver Online Auctions, estate sale bidding"
         image="https://jsgliquidators.com/hero-estate-sale.jpg"
@@ -45,7 +45,7 @@ const Auctions = () => {
             const end = new Date(start);
             end.setHours(21, 0, 0, 0);
             evs.push({
-              name: `JSG Liquidators Weekly Online Estate Auction`,
+              name: `JSG ESTATE LIQUIDATORS Weekly Online Estate Auction`,
               description: "Online estate auction featuring antiques, collectibles, furniture, jewelry, and decor from Denver-area estates.",
               startDate: start.toISOString(),
               endDate: end.toISOString(),

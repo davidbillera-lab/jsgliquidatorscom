@@ -20,7 +20,7 @@ const staticPages: Result[] = [
   { title: "Why Work With Us", href: "/why-work-with-us", excerpt: "Custom plans combining auctions, e-commerce consignment, and upfront-priced cleanout services.", group: "Pages" },
   { title: "Services", href: "/services", excerpt: "Estate sales, e-commerce consignment, business liquidation, cleanouts and junk removal.", group: "Pages" },
   { title: "Auctions & E-Commerce", href: "/auctions", excerpt: "Current online estate auctions and our eBay store.", group: "Pages" },
-  { title: "Reviews", href: "/testimonials", excerpt: "What Denver families and businesses say about working with JSG Liquidators.", group: "Pages" },
+  { title: "Reviews", href: "/testimonials", excerpt: "What Denver families and businesses say about working with JSG ESTATE LIQUIDATORS.", group: "Pages" },
   { title: "About", href: "/about", excerpt: "Denver-based, family-run estate liquidation company.", group: "Pages" },
   { title: "Contact", href: "/contact", excerpt: "Free consultation. Call (805) 444-4069 or send us a message.", group: "Pages" },
 ];
@@ -105,13 +105,13 @@ const Search = () => {
     <Layout>
       <SEOHead
         title="Search"
-        description="Search JSG Liquidators for estate sales, consignment, business liquidation, cleanouts, service areas, FAQs and blog articles across Denver and Colorado."
+        description="Search JSG ESTATE LIQUIDATORS for estate sales, consignment, business liquidation, cleanouts, service areas, FAQs and blog articles across Denver and Colorado."
         canonical="/search"
         noindex
       />
       <section className="container mx-auto px-4 lg:px-8 py-12 lg:py-16 max-w-3xl">
         <h1 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
-          Search JSG Liquidators
+          Search JSG ESTATE LIQUIDATORS
         </h1>
 
         <div className="relative mb-8">
@@ -173,7 +173,7 @@ const Search = () => {
           <div className="mt-12 space-y-8 text-muted-foreground leading-relaxed">
             <section>
               <h2 className="text-xl font-display font-bold text-foreground mb-3">Estate sales, consignment and cleanouts in Denver</h2>
-              <p>JSG Liquidators helps families, executors, property owners and businesses decide what to sell, keep or remove. Our <Link to="/services/estate-sales" className="text-primary underline">online estate sales</Link> include research, photography, listings and buyer coordination for approved items. <Link to="/services/consignment" className="text-primary underline">E-commerce consignment</Link> is an option for individual pieces and smaller collections, with packing and shipping handled under the agreement. Acceptance depends on condition, demand and the marketplace that fits each item.</p>
+              <p>JSG ESTATE LIQUIDATORS helps families, executors, property owners and businesses decide what to sell, keep or remove. Our <Link to="/services/estate-sales" className="text-primary underline">online estate sales</Link> include research, photography, listings and buyer coordination for approved items. <Link to="/services/consignment" className="text-primary underline">E-commerce consignment</Link> is an option for individual pieces and smaller collections, with packing and shipping handled under the agreement. Acceptance depends on condition, demand and the marketplace that fits each item.</p>
             </section>
             <section>
               <h2 className="text-xl font-display font-bold text-foreground mb-3">How are the charges separated?</h2>
@@ -186,6 +186,7 @@ const Search = () => {
             <section>
               <h2 className="text-xl font-display font-bold text-foreground mb-3">What happens at the first consultation?</h2>
               <p>David or Vincent Billera discusses your goals, what needs to stay and which items may suit auction or consignment. For a cleanout, the walkthrough identifies the contents, labor, access and disposal requirements before a written quote is prepared. Scheduling depends on the property and any selected sales channels. Read our <Link to="/faq" className="text-primary underline">frequently asked questions</Link> or <Link to="/contact" className="text-primary underline">request a free consultation</Link> to discuss your own property.</p>
+              <p className="mt-4">You can also <Link to="/walkthrough" className="text-primary underline">request a free one-hour on-site walk-through</Link> during weekday business hours, Monday through Friday, 8am to 6pm Mountain time. Your preferred date and time are a request, not a confirmed appointment; our team follows up to agree on the visit.</p>
             </section>
           </div>
         )}

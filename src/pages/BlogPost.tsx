@@ -41,18 +41,18 @@ const BlogPost = () => {
     "David Billera": {
       name: "David Billera",
       title: "Co-Founder & Lead Liquidation Specialist",
-      bio: "David Billera is the co-founder of JSG Liquidators and has personally overseen hundreds of estate liquidations across the Denver metro area. He specializes in antique valuation, online auction strategy, and custom plans that can combine sales with upfront-priced cleanout services.",
+      bio: "David Billera is the co-founder of JSG ESTATE LIQUIDATORS and has personally overseen hundreds of estate liquidations across the Denver metro area. He specializes in antique valuation, online auction strategy, and custom plans that can combine sales with upfront-priced cleanout services.",
       phone: "(805) 444-4069",
     },
     "Penny": {
       name: "Penny",
       title: "Estate Liquidation Specialist & Content Writer",
-      bio: "Penny is an estate liquidation specialist at JSG Liquidators with firsthand experience in estate sales, downsizing, and the Colorado auction market. She writes to help families understand their options and make informed decisions during estate transitions.",
+      bio: "Penny is an estate liquidation specialist at JSG ESTATE LIQUIDATORS with firsthand experience in estate sales, downsizing, and the Colorado auction market. She writes to help families understand their options and make informed decisions during estate transitions.",
     },
     "JSG Team": {
-      name: "JSG Liquidators Team",
+      name: "JSG ESTATE LIQUIDATORS Team",
       title: "Estate Sales & Cleanout Team",
-      bio: "The JSG Liquidators team helps Denver-area families and property owners plan estate sales, cleanouts, e-commerce consignment, and related removal services around the needs of each property.",
+      bio: "The JSG ESTATE LIQUIDATORS team helps Denver-area families and property owners plan estate sales, cleanouts, e-commerce consignment, and related removal services around the needs of each property.",
     },
   };
 
@@ -76,14 +76,14 @@ const BlogPost = () => {
     if (!post) return null;
     
     const publishDate = post.published_at || post.created_at;
-    const authorName = post.author || "JSG Liquidators";
+    const authorName = post.author || "JSG ESTATE LIQUIDATORS";
     const authorBio = authorBios[authorName] || authorBios["JSG Team"];
     
     return {
       "@context": "https://schema.org",
       "@type": "Article",
       "headline": post.title,
-      "description": post.excerpt || `Read ${post.title} on the JSG Liquidators blog.`,
+      "description": post.excerpt || `Read ${post.title} on the JSG ESTATE LIQUIDATORS blog.`,
       "image": post.featured_image_url || "https://jsgliquidators.com/logo.png",
       "author": { "@id": "https://jsgliquidators.com/#business" },
       "publisher": { "@id": "https://jsgliquidators.com/#business" },
@@ -116,7 +116,7 @@ const BlogPost = () => {
     return (
       <Layout>
         <Helmet>
-          <title>Loading... | JSG Liquidators Blog</title>
+          <title>Loading... | JSG ESTATE LIQUIDATORS Blog</title>
         </Helmet>
         <section className="pt-32 pb-20 bg-background">
           <div className="container mx-auto px-4 lg:px-8 max-w-4xl">
@@ -143,8 +143,10 @@ const BlogPost = () => {
   const breadcrumbSchema = generateBreadcrumbSchema();
   const canonicalUrl = `https://jsgliquidators.com/blog/${post.slug}`;
   const searchMetadata = pageSearchMetadata[`/blog/${post.slug}`];
-  const searchTitle = `${searchMetadata?.title ?? post.title} | JSG Liquidators`;
-  const metaDescription = searchMetadata?.description ?? post.excerpt ?? `Read ${post.title} on the JSG Liquidators blog.`;
+  const pageTitle = searchMetadata?.title ?? post.title;
+  const brandedTitle = `${pageTitle} | JSG ESTATE LIQUIDATORS`;
+  const searchTitle = brandedTitle.length <= 65 ? brandedTitle : pageTitle;
+  const metaDescription = searchMetadata?.description ?? post.excerpt ?? `Read ${post.title} on the JSG ESTATE LIQUIDATORS blog.`;
 
   return (
     <Layout>
@@ -158,12 +160,12 @@ const BlogPost = () => {
         <meta property="og:title" content={searchTitle} />
         <meta property="og:description" content={metaDescription} />
         <meta property="og:url" content={canonicalUrl} />
-        <meta property="og:site_name" content="JSG Liquidators - Estate Sales & Liquidation Denver" />
+        <meta property="og:site_name" content="JSG ESTATE LIQUIDATORS" />
         <meta property="og:locale" content="en_US" />
         {post.featured_image_url && <meta property="og:image" content={post.featured_image_url} />}
         <meta property="article:published_time" content={post.published_at || post.created_at} />
         <meta property="article:modified_time" content={post.updated_at} />
-        <meta property="article:author" content={post.author || "JSG Liquidators"} />
+        <meta property="article:author" content={post.author || "JSG ESTATE LIQUIDATORS"} />
         <meta property="article:section" content="Estate Liquidation" />
         
         {/* Twitter Card */}

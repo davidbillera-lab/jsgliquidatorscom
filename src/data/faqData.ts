@@ -21,7 +21,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         question: "How much does an estate sale or liquidation cost in Denver?",
-        answer: "Every estate is different, so JSG Liquidators provides a custom plan after a free walkthrough. If the plan includes a cleanout, its quoted cost is paid upfront. Auction and e-commerce proceeds may help you recoup some or all of that expense, but results depend on what sells and are not guaranteed.",
+        answer: "Every estate is different, so JSG ESTATE LIQUIDATORS provides a custom plan after a free walkthrough. If the plan includes a cleanout, its quoted cost is paid upfront. Auction and e-commerce proceeds may help you recoup some or all of that expense, but results depend on what sells and are not guaranteed.",
       },
       {
         question: "How long does the estate liquidation process take?",
@@ -36,8 +36,8 @@ export const faqGroups: FaqGroup[] = [
         answer: "The next step depends on the client-approved plan. Suitable items may be considered for e-commerce consignment, while others may be donated, recycled or removed as part of a separately quoted cleanout.",
       },
       {
-        question: "How is JSG Liquidators different from a traditional estate sale company?",
-        answer: "Traditional estate sales are held in-person over a weekend, limiting buyers to local foot traffic. JSG Liquidators uses an online-only auction format that reaches thousands of collectors, dealers, and buyers nationwide — typically achieving higher prices. We also offer AI-assisted cataloging, e-commerce consignment for premium items, and a full cleanout service, making us a complete one-stop solution.",
+        question: "How is JSG ESTATE LIQUIDATORS different from a traditional estate sale company?",
+        answer: "Traditional estate sales are held in-person over a weekend, limiting buyers to local foot traffic. JSG ESTATE LIQUIDATORS uses an online-only auction format that reaches thousands of collectors, dealers, and buyers nationwide — typically achieving higher prices. We also offer AI-assisted cataloging, e-commerce consignment for premium items, and a full cleanout service, making us a complete one-stop solution.",
       },
     ],
   },
@@ -46,7 +46,7 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         question: "How do I clear out a house after someone dies?",
-        answer: "Secure important documents and heirlooms, let family choose keepsakes, then decide what should be sold, donated or removed. JSG Liquidators can create a custom plan for auction, e-commerce and cleanout services. Cleanout work is quoted and paid upfront; sale results are not guaranteed.",
+        answer: "Secure important documents and heirlooms, let family choose keepsakes, then decide what should be sold, donated or removed. JSG ESTATE LIQUIDATORS can create a custom plan for auction, e-commerce and cleanout services. Cleanout work is quoted and paid upfront; sale results are not guaranteed.",
       },
       {
         question: "What is the difference between an estate sale and a cleanout?",
@@ -54,7 +54,7 @@ export const faqGroups: FaqGroup[] = [
       },
       {
         question: "Do you handle the entire estate cleanout after the auction?",
-        answer: "Yes — JSG Liquidators offers complete estate cleanout and junk removal after every auction. We handle donation coordination with local Colorado charities, responsible recycling, and proper disposal of remaining items, leaving the property broom-clean and ready for its next chapter.",
+        answer: "Yes — JSG ESTATE LIQUIDATORS offers complete estate cleanout and junk removal after every auction. We handle donation coordination with local Colorado charities, responsible recycling, and proper disposal of remaining items, leaving the property broom-clean and ready for its next chapter.",
       },
       {
         question: "Is there an upfront cost for a cleanout or junk removal?",
@@ -92,11 +92,11 @@ export const faqGroups: FaqGroup[] = [
     items: [
       {
         question: "What do I do with all my parents' stuff?",
-        answer: "Keep what's meaningful, sell what has value, donate what helps others, and remove the rest. JSG Liquidators can coordinate the entire process — sorting, AI-assisted appraisal, online auction and e-commerce sales, donation coordination, and final cleanout. Cleanout work is quoted and paid upfront; later sale proceeds may help you recoup that expense.",
+        answer: "Keep what's meaningful, sell what has value, donate what helps others, and remove the rest. JSG ESTATE LIQUIDATORS can coordinate the entire process — sorting, AI-assisted appraisal, online auction and e-commerce sales, donation coordination, and final cleanout. Cleanout work is quoted and paid upfront; later sale proceeds may help you recoup that expense.",
       },
       {
         question: "Who buys estate items and removes the junk?",
-        answer: "JSG Liquidators can coordinate online auction or e-commerce sales for approved items and separately quoted cleanout or removal work. The plan explains how remaining items will be handled and what the cleanout includes.",
+        answer: "JSG ESTATE LIQUIDATORS can coordinate online auction or e-commerce sales for approved items and separately quoted cleanout or removal work. The plan explains how remaining items will be handled and what the cleanout includes.",
       },
       {
         question: "What areas of Colorado do you serve?",

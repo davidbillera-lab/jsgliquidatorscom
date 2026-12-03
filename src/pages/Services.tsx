@@ -146,7 +146,7 @@ const servicesFaq = [
   },
   {
     question: "Do you handle junk removal after an estate sale?",
-    answer: "Yes! JSG Liquidators offers complete estate cleanout and junk removal services after every estate sale. We handle donation coordination, recycling, and responsible disposal—and we often find additional valuable items during removal that can be auctioned to offset your costs."
+    answer: "Yes! JSG ESTATE LIQUIDATORS offers complete estate cleanout and junk removal services after every estate sale. We handle donation coordination, recycling, and responsible disposal—and we often find additional valuable items during removal that can be auctioned to offset your costs."
   },
   {
     question: "What areas in Colorado do you serve?",

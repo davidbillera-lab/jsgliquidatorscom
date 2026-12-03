@@ -37,9 +37,9 @@ const Testimonials = () => {
     <Layout>
       <SEOHead
         title="Estate Sale Reviews & Testimonials Denver"
-        description="Read 5-star reviews from JSG Liquidators clients on estate sales, liquidation, junk removal, and auction services across Denver, CO."
+        description="Read 5-star reviews from JSG ESTATE LIQUIDATORS clients on estate sales, liquidation, junk removal, and auction services across Denver, CO."
         canonical="/testimonials"
-        keywords="estate sale reviews Denver, estate liquidation testimonials Colorado, JSG Liquidators reviews, estate sale company reviews Denver CO, junk removal reviews Denver, estate cleanout reviews"
+        keywords="estate sale reviews Denver, estate liquidation testimonials Colorado, JSG ESTATE LIQUIDATORS reviews, estate sale company reviews Denver CO, junk removal reviews Denver, estate cleanout reviews"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "Testimonials", url: "/testimonials" },

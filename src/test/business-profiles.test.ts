@@ -24,7 +24,7 @@ describe("Owner-approved business profiles", () => {
     expect(businesses).toHaveLength(1);
     expect(businesses[0]).toMatchObject({
       "@id": "https://jsgliquidators.com/#business",
-      name: "JSG Liquidators",
+      name: "JSG ESTATE LIQUIDATORS",
       telephone: "+1-805-444-4069",
       address: { "@type": "PostalAddress", addressLocality: "Denver", addressRegion: "CO", addressCountry: "US" },
     });

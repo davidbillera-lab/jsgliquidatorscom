@@ -17,7 +17,7 @@ const NotFound = () => {
     <Layout>
       <SEOHead
         title="Page Not Found"
-        description="The page you're looking for doesn't exist. Return to JSG Liquidators homepage."
+        description="The page you're looking for doesn't exist. Return to JSG ESTATE LIQUIDATORS homepage."
         noindex={true}
       />
       

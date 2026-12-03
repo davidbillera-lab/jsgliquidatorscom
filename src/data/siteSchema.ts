@@ -159,7 +159,7 @@ export const siteSchemaGraph = {
       ],
       "@id": "https://jsgliquidators.com/#business",
       "additionalType": "https://en.wikipedia.org/wiki/Estate_liquidation",
-      "name": "JSG Liquidators",
+      "name": "JSG ESTATE LIQUIDATORS",
       "legalName": "JSG Liquidators LLC",
       "description": "Denver estate sale company offering online estate auctions, e-commerce consignment, estate cleanouts, junk removal and business liquidation across the Denver metro and Colorado Front Range.",
       "url": "https://jsgliquidators.com",
@@ -236,7 +236,7 @@ export const siteSchemaGraph = {
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "JSG Liquidators services",
+        "name": "JSG ESTATE LIQUIDATORS services",
         "itemListElement": [
           {
             "@type": "Offer",
@@ -301,7 +301,7 @@ export const siteSchemaGraph = {
       "@type": "WebSite",
       "@id": "https://jsgliquidators.com/#website",
       "url": "https://jsgliquidators.com",
-      "name": "JSG Liquidators",
+      "name": "JSG ESTATE LIQUIDATORS",
       "description": "Colorado's trusted estate sale and liquidation company",
       "publisher": {
         "@id": "https://jsgliquidators.com/#business"

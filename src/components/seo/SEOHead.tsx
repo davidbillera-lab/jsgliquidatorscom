@@ -41,8 +41,10 @@ interface SEOHeadProps {
 export const SEOHead = ({ title, description, canonical, type = "website", keywords, image, noindex, faqSchema, breadcrumbs, reviews, aggregateRating, events }: SEOHeadProps) => {
   const pathname = useLocation().pathname.replace(/\/$/, "") || "/";
   const searchMetadata = pageSearchMetadata[pathname];
-  const siteTitle = "Estate Sales Denver | JSG Liquidators | Estate Sale Company";
-  const fullTitle = title === "Home" ? siteTitle : `${searchMetadata?.title ?? title} | JSG Liquidators`;
+  const siteTitle = "Estate Sales Denver | JSG ESTATE LIQUIDATORS";
+  const pageTitle = searchMetadata?.title ?? title;
+  const brandedTitle = `${pageTitle} | JSG ESTATE LIQUIDATORS`;
+  const fullTitle = title === "Home" ? siteTitle : brandedTitle.length <= 65 ? brandedTitle : pageTitle;
   description = searchMetadata?.description ?? description;
   const siteUrl = "https://jsgliquidators.com";
   const canonicalUrl = `${siteUrl}${pathname === "/pricing" ? pathname : canonical ?? pathname}`;
@@ -131,7 +133,7 @@ export const SEOHead = ({ title, description, canonical, type = "website", keywo
       <meta property="og:title" content={fullTitle} />
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonicalUrl} />
-      <meta property="og:site_name" content="JSG Liquidators - Estate Sales & Liquidation Denver" />
+      <meta property="og:site_name" content="JSG ESTATE LIQUIDATORS" />
       <meta property="og:locale" content="en_US" />
       <meta property="og:image" content={ogImage} />
       

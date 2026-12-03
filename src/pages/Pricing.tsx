@@ -71,7 +71,7 @@ const Pricing = () => {
       downside: "You pay full price — and anything valuable goes straight to the landfill.",
     },
     {
-      model: "JSG Liquidators",
+      model: "JSG ESTATE LIQUIDATORS",
       approach: "Cleanout, online auctions, and e-commerce consignment in one plan, built around your property and goals. Auction and e-commerce sales carry a 35% commission on items sold.",
       downside: "Cleanout costs are paid upfront. Optional sale proceeds may help recoup that expense, with no guarantee of a specific return.",
     },
@@ -99,7 +99,7 @@ const Pricing = () => {
   const howToJsonLd = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    "name": "How JSG Liquidators prices an estate sale, cleanout, or liquidation in Denver",
+    "name": "How JSG ESTATE LIQUIDATORS prices an estate sale, cleanout, or liquidation in Denver",
     "description": "Every job is quoted individually: a free walkthrough, clear upfront cleanout pricing when removal is included, and optional online auction or e-commerce sales whose proceeds may help recoup costs.",
     "step": howToSteps.map((step, i) => ({
       "@type": "HowToStep",
@@ -112,7 +112,7 @@ const Pricing = () => {
   const faqs = [
     {
       question: "How much do estate sale companies charge in Denver?",
-      answer: "Across the industry, many estate sale companies work on commission, and some add setup fees or sale minimums. JSG Liquidators charges a 35% commission on items sold through online auction or e-commerce consignment, with terms confirmed in writing before anything is listed. If a cleanout is included, its quoted cost is paid upfront. Optional auction and e-commerce proceeds may help you recoup some or all of that expense, but results are not guaranteed.",
+      answer: "Across the industry, many estate sale companies work on commission, and some add setup fees or sale minimums. JSG ESTATE LIQUIDATORS charges a 35% commission on items sold through online auction or e-commerce consignment, with terms confirmed in writing before anything is listed. If a cleanout is included, its quoted cost is paid upfront. Optional auction and e-commerce proceeds may help you recoup some or all of that expense, but results are not guaranteed.",
     },
     {
       question: "What commission do you take on auction and consignment sales?",

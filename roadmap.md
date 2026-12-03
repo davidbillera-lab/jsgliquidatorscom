@@ -1,5 +1,10 @@
 # Roadmap
 
+- [x] Dec 3 audit item 1: website public identity, metadata, headings and copy use owner-confirmed JSG ESTATE LIQUIDATORS; legal entity and verbatim reviews preserved. Single business schema and unchanged contacts verified; preview only.
+- [x] Dec 3 audit items 2–3: both flagged guides render without JavaScript; /search expanded with existing weekday walk-through details and verified at 332 visible words. Intentional noindex preserved.
+- [ ] Dec 3 audit item 4: compare AI recommendations — blocked on the assistants' actual answers referenced but absent from the upload; no invented competitor claims or Google profile changes.
+- [x] Dec 3 audit item 5: existing dedicated service pages verified with Denver/service headings, readable content, booking links and homepage service links; no duplicate pages created.
+
 - [x] Add a private SEO profile-link report at /seo-report with six shared profiles, verified evidence, last-checked dates, and saved manual updates; admin-only access and save/reload verified using a temporary test account.
 
 - [x] Strengthen the existing Highlands Ranch, Denver, Castle Rock, Englewood and Littleton landing pages: distinct local content, pricing clarity, internal links and consultation CTAs. All five return readable HTML with unique metadata, one H1, self-referencing canonicals and valid JSON-LD; phone pricing-to-consultation flow verified.

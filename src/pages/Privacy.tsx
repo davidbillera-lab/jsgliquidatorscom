@@ -8,7 +8,7 @@ const Privacy = () => {
     <Layout>
       <SEOHead
         title="Privacy Policy"
-        description="How JSG Liquidators collects, uses, and protects information submitted through jsgliquidators.com, including contact form details and website analytics."
+        description="How JSG ESTATE LIQUIDATORS collects, uses, and protects information submitted through jsgliquidators.com, including contact form details and website analytics."
         canonical="/privacy"
         breadcrumbs={[
           { name: "Home", url: "/" },
@@ -26,7 +26,7 @@ const Privacy = () => {
           <div>
             <h2 className="font-display text-xl font-semibold text-foreground mb-2">Who we are</h2>
             <p>
-              JSG Liquidators ("we", "us") provides estate sale, e-commerce consignment,
+              JSG ESTATE LIQUIDATORS ("we", "us") provides estate sale, e-commerce consignment,
               business liquidation, cleanout, and junk removal services in the Denver metro
               area. This policy explains what information we collect through
               jsgliquidators.com and how we use it.
@@ -132,7 +132,7 @@ const Privacy = () => {
           <div>
             <h2 className="font-display text-xl font-semibold text-foreground mb-2">Contact us</h2>
             <p>
-              JSG Liquidators — Serving the Greater Denver Metro Area
+              JSG ESTATE LIQUIDATORS — Serving the Greater Denver Metro Area
               <br />
               David:{" "}
               <a href="tel:805-444-4069" className="text-primary hover:underline">

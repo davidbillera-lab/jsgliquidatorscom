@@ -62,7 +62,7 @@ const About = () => {
         title="About Our Denver Estate Sale Company"
         description="Meet David and Vincent, Denver estate liquidation experts offering auctions, e-commerce consignment and clearly quoted cleanout services."
         canonical="/about"
-        keywords="about JSG Liquidators, estate liquidation company Denver, estate sale experts Colorado, Denver estate sale company, trusted liquidators Colorado, David Billera estate sales"
+        keywords="about JSG ESTATE LIQUIDATORS, estate liquidation company Denver, estate sale experts Colorado, Denver estate sale company, trusted liquidators Colorado, David Billera estate sales"
         breadcrumbs={[
           { name: "Home", url: "/" },
           { name: "About Us", url: "/about" },
@@ -106,7 +106,7 @@ const About = () => {
               </h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  JSG Liquidators is operated by JSG Liquidators LLC. Our mission is to help Colorado families and 
+                  JSG ESTATE LIQUIDATORS is operated by JSG Liquidators LLC. Our mission is to help Colorado families and 
                   businesses navigate the often overwhelming process of estate liquidation with 
                   professionalism, transparency, and care.
                 </p>
@@ -176,7 +176,7 @@ const About = () => {
           >
             <span className="text-accent font-medium text-sm uppercase tracking-wider">Meet the Team</span>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-foreground mt-2 mb-4">
-              The People Behind JSG Liquidators
+              The People Behind JSG ESTATE LIQUIDATORS
             </h2>
             <p className="text-lg text-muted-foreground">
               A family-built business driven by expertise, integrity, and a genuine passion for helping Colorado families.
@@ -213,7 +213,7 @@ const About = () => {
                 ))}
               </div>
               <meta itemProp="telephone" content="+1-805-444-4069" />
-              <meta itemProp="worksFor" content="JSG Liquidators" />
+              <meta itemProp="worksFor" content="JSG ESTATE LIQUIDATORS" />
             </motion.div>
 
             <motion.div
@@ -229,10 +229,10 @@ const About = () => {
               <h3 className="text-xl font-display font-bold text-foreground mb-1" itemProp="name">Vincent Billera</h3>
               <p className="text-accent font-medium text-sm mb-4" itemProp="jobTitle">Co-Founder &amp; Operations Director</p>
               <p className="text-muted-foreground leading-relaxed mb-4" itemProp="description">
-                David's brother Vincent oversees the operational side of JSG Liquidators, coordinating estate cleanouts, junk removal 
+                David's brother Vincent oversees the operational side of JSG ESTATE LIQUIDATORS, coordinating estate cleanouts, junk removal 
                 logistics, and the e-commerce consignment program. His background in logistics and customer service 
                 ensures every project runs smoothly from initial consultation through final property clearance. 
-                Vincent is the point of contact for scheduling and day-of-service coordination. JSG Liquidators is fully insured.
+                Vincent is the point of contact for scheduling and day-of-service coordination. JSG ESTATE LIQUIDATORS is fully insured.
               </p>
               <div className="flex flex-wrap gap-2">
                 {["Estate Cleanout", "Junk Removal", "E-Commerce", "Logistics"].map(tag => (
@@ -240,7 +240,7 @@ const About = () => {
                 ))}
               </div>
               <meta itemProp="telephone" content="+1-805-340-4817" />
-              <meta itemProp="worksFor" content="JSG Liquidators" />
+              <meta itemProp="worksFor" content="JSG ESTATE LIQUIDATORS" />
             </motion.div>
           </motion.div>
         </div>

@@ -29,7 +29,7 @@ export const commercialServices: CommercialService[] = [
       {
         heading: "What a commercial clean-out covers",
         paragraphs: [
-          "A commercial clean-out empties a business property so it can be renovated, re-leased, sold or handed back to a landlord. JSG Liquidators handles the sorting, removal and hauling, and we look at what is inside before anything is thrown away.",
+          "A commercial clean-out empties a business property so it can be renovated, re-leased, sold or handed back to a landlord. JSG ESTATE LIQUIDATORS handles the sorting, removal and hauling, and we look at what is inside before anything is thrown away.",
           "Usable furniture, fixtures, equipment and bulk inventory can go to auction instead of a dumpster. What does not sell is donated, recycled or disposed of properly.",
         ],
         bullets: [
@@ -74,7 +74,7 @@ export const commercialServices: CommercialService[] = [
       {
         heading: "Full hotel clean-outs",
         paragraphs: [
-          "Hotel clean-outs usually come before a renovation, rebrand, sale or demolition. JSG Liquidators clears the whole property: guest rooms, lobbies and common areas, board and meeting rooms, back-of-house storage and equipment.",
+          "Hotel clean-outs usually come before a renovation, rebrand, sale or demolition. JSG ESTATE LIQUIDATORS clears the whole property: guest rooms, lobbies and common areas, board and meeting rooms, back-of-house storage and equipment.",
           "Furniture, fixtures and equipment (FF&E) such as beds, case goods, seating, lighting, televisions and commercial equipment can be sold at auction rather than sent to a landfill.",
         ],
       },
