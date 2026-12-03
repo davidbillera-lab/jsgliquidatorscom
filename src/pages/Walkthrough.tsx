@@ -9,6 +9,7 @@ import { useToast } from "@/hooks/use-toast";
 import { Layout } from "@/components/layout/Layout";
 import { SEOHead } from "@/components/seo/SEOHead";
 import { z } from "zod";
+import { LEAD_SERVICES } from "@/lib/leadServices";
 import { requestWalkthrough, TIME_WINDOWS } from "@/lib/requestWalkthrough.functions";
 
 const walkthroughSchema = z.object({
@@ -17,7 +18,7 @@ const walkthroughSchema = z.object({
   phone: z.string().trim().min(7, "Please enter a phone number").max(20, "Phone must be less than 20 characters"),
   propertyCity: z.string().trim().min(1, "Property city is required").max(100, "City must be less than 100 characters"),
   propertyAddress: z.string().trim().max(200, "Address must be less than 200 characters").optional(),
-  serviceInterest: z.string().max(100).optional(),
+  serviceInterest: z.enum(LEAD_SERVICES, { message: "Please choose what you need" }),
   preferredDate: z
     .string()
     .min(1, "Please pick a date")
@@ -29,14 +30,7 @@ const walkthroughSchema = z.object({
   notes: z.string().trim().max(2000, "Notes must be less than 2000 characters").optional(),
 });
 
-const services = [
-  "Estate Sale Auction",
-  "E-Commerce Consignment",
-  "Business Liquidation",
-  "Estate Cleanout",
-  "Junk Removal",
-  "Not Sure - Need Consultation",
-];
+const services = LEAD_SERVICES;
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -79,7 +73,7 @@ const Walkthrough = () => {
         data: {
           ...validatedData,
           propertyAddress: validatedData.propertyAddress ?? "",
-          serviceInterest: validatedData.serviceInterest ?? "",
+          serviceInterest: validatedData.serviceInterest,
           notes: validatedData.notes ?? "",
           preferredTimeWindow: validatedData.preferredTimeWindow as (typeof TIME_WINDOWS)[number],
         },
@@ -234,10 +228,11 @@ const Walkthrough = () => {
                       {errors.phone && <p className="text-sm text-destructive">{errors.phone}</p>}
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="serviceInterest">Service You're Considering</Label>
+                      <Label htmlFor="serviceInterest">What do you need? *</Label>
                       <select
                         id="serviceInterest"
                         name="serviceInterest"
+                        required
                         value={formData.serviceInterest}
                         onChange={handleChange}
                         className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
@@ -249,6 +244,7 @@ const Walkthrough = () => {
                           </option>
                         ))}
                       </select>
+                      {errors.serviceInterest && <p className="text-sm text-destructive">{errors.serviceInterest}</p>}
                     </div>
                   </div>
 

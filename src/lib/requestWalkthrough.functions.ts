@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
 import { FORM_NOTIFICATION_FROM, FORM_NOTIFICATION_TO } from "@/lib/formNotificationEmail";
+import { LEAD_SERVICES } from "@/lib/leadServices";
 
 const TO_EMAIL = FORM_NOTIFICATION_TO;
 const FROM_EMAIL = FORM_NOTIFICATION_FROM;
@@ -19,7 +20,7 @@ const WalkthroughSchema = z.object({
   phone: z.string().trim().min(7).max(20),
   propertyCity: z.string().trim().min(1).max(100),
   propertyAddress: z.string().trim().max(200).optional().default(""),
-  serviceInterest: z.string().trim().max(100).optional().default(""),
+  serviceInterest: z.enum(LEAD_SERVICES),
   preferredDate: z
     .string()
     .regex(/^\d{4}-\d{2}-\d{2}$/)
@@ -56,6 +57,20 @@ export const requestWalkthrough = createServerFn({ method: "POST" })
       notes,
     } = data;
 
+    const { screenSubmission, logFilteredSubmission } = await import("@/lib/leadScreening.server");
+    const screen = await screenSubmission({
+      name, email, phone, service: serviceInterest,
+      message: [notes, `Property: ${propertyCity} ${propertyAddress}`.trim()].filter(Boolean).join("\n"),
+    });
+    if (screen.verdict === "solicitation") {
+      await logFilteredSubmission({
+        form: "walkthrough", name, email, phone, service: serviceInterest, message: notes,
+        details: { propertyCity, propertyAddress, preferredDate, preferredTimeWindow },
+        reason: screen.reason,
+      });
+      return { success: true as const };
+    }
+
     const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
     const { error: insertError } = await supabaseAdmin.from("walkthrough_requests").insert({
       name,
@@ -87,7 +102,7 @@ export const requestWalkthrough = createServerFn({ method: "POST" })
       <p><strong>Phone:</strong> ${escapeHtml(phone)}</p>
       <p><strong>Property city:</strong> ${escapeHtml(propertyCity)}</p>
       ${propertyAddress ? `<p><strong>Property address:</strong> ${escapeHtml(propertyAddress)}</p>` : ""}
-      ${serviceInterest ? `<p><strong>Service interest:</strong> ${escapeHtml(serviceInterest)}</p>` : ""}
+      <p><strong>What do you need?</strong> ${escapeHtml(serviceInterest)}</p>
       <p><strong>Preferred date:</strong> ${escapeHtml(formattedDate)}</p>
       <p><strong>Preferred time:</strong> ${escapeHtml(preferredTimeWindow)}</p>
       ${notes ? `<p><strong>Notes:</strong></p><p style="white-space:pre-wrap">${escapeHtml(notes)}</p>` : ""}

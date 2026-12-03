@@ -10,26 +10,20 @@ import { Layout } from "@/components/layout/Layout";
 import { SEOHead } from "@/components/seo/SEOHead";
 import { supabase } from "@/integrations/supabase/client";
 import { z } from "zod";
+import { LEAD_SERVICES } from "@/lib/leadServices";
 import { sendContactMessage } from "@/lib/sendContactMessage.functions";
 
 const contactSchema = z.object({
   name: z.string().trim().min(1, "Name is required").max(100, "Name must be less than 100 characters"),
   email: z.string().trim().email("Please enter a valid email").max(255, "Email must be less than 255 characters"),
   phone: z.string().trim().max(20, "Phone must be less than 20 characters").optional(),
-  service: z.string().max(100, "Service must be less than 100 characters").optional(),
+  service: z.enum(LEAD_SERVICES, { message: "Please choose what you need" }),
   message: z.string().trim().min(1, "Message is required").max(2000, "Message must be less than 2000 characters"),
 });
 
 const serviceAreas = ["Highlands Ranch", "Denver", "Castle Rock", "Englewood", "Littleton"];
 
-const services = [
-  "Estate Sale Auction",
-  "E-Commerce Consignment",
-  "Business Liquidation",
-  "Estate Cleanout",
-  "Junk Removal",
-  "Not Sure - Need Consultation",
-];
+const services = LEAD_SERVICES;
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -207,10 +201,11 @@ const Contact = () => {
                       />
                     </div>
                     <div className="space-y-2">
-                      <Label htmlFor="service">Service Needed</Label>
+                      <Label htmlFor="service">What do you need? *</Label>
                       <select
                         id="service"
                         name="service"
+                        required
                         value={formData.service}
                         onChange={handleChange}
                         className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-hidden focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
@@ -222,6 +217,7 @@ const Contact = () => {
                           </option>
                         ))}
                       </select>
+                      {errors.service && <p className="text-sm text-destructive">{errors.service}</p>}
                     </div>
                   </div>
 

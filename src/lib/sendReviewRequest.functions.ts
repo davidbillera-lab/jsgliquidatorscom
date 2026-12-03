@@ -1,3 +1,4 @@
+import { FORM_NOTIFICATION_FROM } from "@/lib/formNotificationEmail";
 import { createServerFn } from "@tanstack/react-start";
 import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
@@ -70,7 +71,7 @@ export const sendReviewRequest = createServerFn({ method: "POST" })
       method: "POST",
       headers: { "Content-Type": "application/json", Authorization: `Bearer ${resendKey}` },
       body: JSON.stringify({
-        from: "JSG Liquidators <onboarding@resend.dev>",
+        from: FORM_NOTIFICATION_FROM,
         to: [customerEmail],
         reply_to: "jsgliquidators@jsgliquidators.com",
         subject: `${customerName}, would you share a quick review?`,
