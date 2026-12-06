@@ -8,6 +8,7 @@ import {
   Scripts,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   Link,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
@@ -66,6 +67,8 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  // Ad landing page must stay single-purpose: no chat widget.
+  const hideChat = useRouterState({ select: (st) => st.location.pathname === "/auction" });
 
   // ported from main.tsx — conversion + Core Web Vitals tracking
   useEffect(() => {
@@ -80,7 +83,7 @@ function RootComponent() {
         <Outlet />
         <ClientOnly fallback={null}>
           <Suspense fallback={null}>
-            <AskJsgChat />
+            {!hideChat && <AskJsgChat />}
           </Suspense>
         </ClientOnly>
       </TooltipProvider>

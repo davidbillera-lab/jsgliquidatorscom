@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AdminAuthRouteImport } from './routes/admin-auth'
+import { Route as AuctionRouteImport } from './routes/auction'
 import { Route as AuctionsRouteImport } from './routes/auctions'
 import { Route as BlogAdminRouteImport } from './routes/blog-admin'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -56,6 +57,11 @@ const AboutRoute = AboutRouteImport.update({
 const AdminAuthRoute = AdminAuthRouteImport.update({
   id: '/admin-auth',
   path: '/admin-auth',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuctionRoute = AuctionRouteImport.update({
+  id: '/auction',
+  path: '/auction',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuctionsRoute = AuctionsRouteImport.update({
@@ -216,6 +222,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin-auth': typeof AdminAuthRoute
+  '/auction': typeof AuctionRoute
   '/auctions': typeof AuctionsRoute
   '/blog-admin': typeof BlogAdminRoute
   '/contact': typeof ContactRoute
@@ -251,6 +258,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin-auth': typeof AdminAuthRoute
+  '/auction': typeof AuctionRoute
   '/auctions': typeof AuctionsRoute
   '/blog-admin': typeof BlogAdminRoute
   '/contact': typeof ContactRoute
@@ -287,6 +295,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/admin-auth': typeof AdminAuthRoute
+  '/auction': typeof AuctionRoute
   '/auctions': typeof AuctionsRoute
   '/blog-admin': typeof BlogAdminRoute
   '/contact': typeof ContactRoute
@@ -324,6 +333,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin-auth'
+    | '/auction'
     | '/auctions'
     | '/blog-admin'
     | '/contact'
@@ -359,6 +369,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin-auth'
+    | '/auction'
     | '/auctions'
     | '/blog-admin'
     | '/contact'
@@ -394,6 +405,7 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/admin-auth'
+    | '/auction'
     | '/auctions'
     | '/blog-admin'
     | '/contact'
@@ -430,6 +442,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AdminAuthRoute: typeof AdminAuthRoute
+  AuctionRoute: typeof AuctionRoute
   AuctionsRoute: typeof AuctionsRoute
   BlogAdminRoute: typeof BlogAdminRoute
   ContactRoute: typeof ContactRoute
@@ -483,6 +496,13 @@ declare module '@tanstack/react-router' {
       path: '/admin-auth'
       fullPath: '/admin-auth'
       preLoaderRoute: typeof AdminAuthRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/auction': {
+      id: '/auction'
+      path: '/auction'
+      fullPath: '/auction'
+      preLoaderRoute: typeof AuctionRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/auctions': {
@@ -702,6 +722,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AdminAuthRoute: AdminAuthRoute,
+  AuctionRoute: AuctionRoute,
   AuctionsRoute: AuctionsRoute,
   BlogAdminRoute: BlogAdminRoute,
   ContactRoute: ContactRoute,
