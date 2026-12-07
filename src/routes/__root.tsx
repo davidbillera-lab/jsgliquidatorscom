@@ -1,4 +1,4 @@
-import { useEffect, lazy, Suspense } from "react";
+import { useEffect, useRef, lazy, Suspense } from "react";
 import { ClientOnly } from "@tanstack/react-router";
 const AskJsgChat = lazy(() => import("@/components/AskJsgChat"));
 import { QueryClientProvider, type QueryClient } from "@tanstack/react-query";
@@ -20,6 +20,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
 import { initTracking } from "@/lib/tracking";
+import { metaPixelBootstrap } from "@/lib/metaPixel";
 import { reportLovableError } from "@/lib/lovable-error-reporting";
 import { googleTagsBootstrap, siteSchemaGraph } from "@/data/siteSchema";
 
@@ -42,6 +43,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     scripts: [
       { children: googleTagsBootstrap },
+      { children: metaPixelBootstrap },
       { type: "application/ld+json", children: JSON.stringify(siteSchemaGraph) },
     ],
   }),
@@ -74,6 +76,15 @@ function RootComponent() {
   useEffect(() => {
     initTracking();
   }, []);
+
+  // Meta pixel: the bootstrap records the first page view; record later in-app navigations.
+  const pathname = useRouterState({ select: (st) => st.location.pathname });
+  const firstPath = useRef(true);
+  useEffect(() => {
+    if (firstPath.current) { firstPath.current = false; return; }
+    const w = window as Window & { fbq?: (...a: unknown[]) => void };
+    w.fbq?.("track", "PageView");
+  }, [pathname]);
 
   return (
     <QueryClientProvider client={queryClient}>

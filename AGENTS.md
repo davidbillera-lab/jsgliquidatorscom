@@ -16,3 +16,4 @@
 - The private SEO report joins shared business profiles with admin-only `seo_profile_checks` records; dates and evidence are saved manually, never inferred from page opens or presented as automated checks.
 - Every lead form requires a service from `src/lib/leadServices.ts` and runs `screenSubmission` (`src/lib/leadScreening.server.ts`) before any email; solicitations go to admin-only `filtered_submissions` with no email, and any screening failure sends the lead — a real lead must never be lost to the filter.
 - All site emails send from the constants in `src/lib/formNotificationEmail.ts` (verified domain) — never onboarding@resend.dev.
+- The Meta pixel loads sitewide from `src/lib/metaPixel.ts` via `__root.tsx`: a queue stub fires the first PageView immediately, the library loads after page load (protects LCP), and route changes send later PageViews.
