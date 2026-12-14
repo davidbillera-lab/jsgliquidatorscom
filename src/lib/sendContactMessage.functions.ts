@@ -65,5 +65,5 @@ export const sendContactMessage = createServerFn({ method: "POST" })
       throw new Error("Email send failed");
     }
 
-    return { success: true as const };
+    return { success: true as const, leadEventId: crypto.randomUUID() };
   });

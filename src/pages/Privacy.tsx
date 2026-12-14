@@ -1,7 +1,7 @@
 import { Layout } from "@/components/layout/Layout";
 import { SEOHead } from "@/components/seo/SEOHead";
 
-const LAST_UPDATED = "August 9, 2026";
+const LAST_UPDATED = "December 14, 2026";
 
 const Privacy = () => {
   return (
@@ -44,7 +44,7 @@ const Privacy = () => {
               <li>
                 <strong className="text-foreground">Automatically collected data:</strong> pages
                 viewed, referring site, approximate location, device and browser type, collected
-                through Google Analytics, Google Tag Manager, and Google Ads tags.
+                through Google Analytics, Google Tag Manager, Google Ads tags, and Meta Pixel.
               </li>
             </ul>
           </div>
@@ -67,8 +67,7 @@ const Privacy = () => {
             <p>
               We share information only with the vendors that help us operate the site and our
               business — website and database hosting, email delivery, and analytics/advertising
-              providers such as Google. These providers may only use the information to perform
-              services for us.
+              providers such as Google and Meta, which process information under their own privacy policies.
             </p>
           </div>
 
@@ -79,6 +78,15 @@ const Privacy = () => {
               measurement. You can block or delete cookies in your browser settings; some parts of
               the site may not function as intended if you do. You can also opt out of Google
               Analytics using Google's browser add-on.
+            </p>
+            <p className="mt-3">
+              Meta Pixel shares page visits, auction link clicks, and successful evaluation-request
+              events with Meta to measure advertising, build audiences, and optimize ads for completed
+              leads. Evaluation events do not include your name, email, phone number, or message.
+              Advertising tracking stays off in consent-required or unknown regions without an
+              advertising permission choice, and honors an explicit refusal and Global Privacy Control.
+              Enable Global Privacy Control to stop future Meta events, or contact us using the email
+              below for help withdrawing permission. Your inquiry still reaches us when tracking is off.
             </p>
           </div>
 

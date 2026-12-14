@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add Meta standard Lead after confirmed contact/evaluation notifications: preview customer-style submission sent exactly one Lead to pixel 891075880121488; reload did not duplicate it, screened test sent none, and consent-required region loaded no Meta tag. Nine focused tests passed. Not published; provider receipt and optimization eligibility need Events Manager access; consent prompt choice remains open (default: skip consent/unknown regions).
+
 - [x] Dec 3 audit item 1: website public identity, metadata, headings and copy use owner-confirmed JSG ESTATE LIQUIDATORS; legal entity and verbatim reviews preserved. Single business schema and unchanged contacts verified; preview only.
 - [x] Dec 3 audit items 2–3: both flagged guides render without JavaScript; /search expanded with existing weekday walk-through details and verified at 332 visible words. Intentional noindex preserved.
 - [ ] Dec 3 audit item 4: compare AI recommendations — blocked on the assistants' actual answers referenced but absent from the upload; no invented competitor claims or Google profile changes.

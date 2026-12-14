@@ -1,4 +1,4 @@
-import { useEffect, useRef, lazy, Suspense } from "react";
+import { useEffect, lazy, Suspense } from "react";
 import { ClientOnly } from "@tanstack/react-router";
 const AskJsgChat = lazy(() => import("@/components/AskJsgChat"));
 import { QueryClientProvider, type QueryClient } from "@tanstack/react-query";
@@ -20,7 +20,7 @@ import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/NotFound";
 import { initTracking } from "@/lib/tracking";
-import { metaPixelBootstrap } from "@/lib/metaPixel";
+import { metaPixelBootstrap, trackMetaPageView, subscribeMetaConsent } from "@/lib/metaPixel";
 import { reportLovableError } from "@/lib/lovable-error-reporting";
 import { googleTagsBootstrap, siteSchemaGraph } from "@/data/siteSchema";
 
@@ -77,13 +77,12 @@ function RootComponent() {
     initTracking();
   }, []);
 
-  // Meta pixel: the bootstrap records the first page view; record later in-app navigations.
+  useEffect(() => subscribeMetaConsent(), []);
+
+  // Initial and later page views use the same advertising permission gate.
   const pathname = useRouterState({ select: (st) => st.location.pathname });
-  const firstPath = useRef(true);
   useEffect(() => {
-    if (firstPath.current) { firstPath.current = false; return; }
-    const w = window as Window & { fbq?: (...a: unknown[]) => void };
-    w.fbq?.("track", "PageView");
+    void trackMetaPageView();
   }, [pathname]);
 
   return (
